@@ -97,14 +97,14 @@ export const DiscreetLabelSliderCard: React.FC<
   return (
     <section
       data-tutorial-target={tutorialTarget}
-      aria-label="Kéo thanh trượt so sánh tem sàn TMĐT và tem ẩn danh Daily Wellness"
+      aria-label="So sánh hai mẫu tem mô phỏng"
       className={`rounded-xl bg-white border-[2.5px] border-[#141413] shadow-[4px_4px_0_#141413] ${
         compact ? 'p-3 space-y-2.5' : 'p-3.5 space-y-3'
       }`}
     >
       <div className="flex items-center justify-between gap-2">
         <span className="font-mono text-[11px] font-bold uppercase tracking-wide text-[#141413]">
-          Đối chiếu tem bọc kín (0 tên shop, 0 tên món)
+          So sánh hai mẫu tem
         </span>
         <div className="flex items-center gap-2 shrink-0">
           <span className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-[#0F5C56] tabular-nums">
@@ -137,7 +137,7 @@ export const DiscreetLabelSliderCard: React.FC<
               <span>TEM SÀN TMĐT</span>
             </span>
             <span className="px-2 py-0.5 rounded bg-[#F26B50] text-[#141413] font-mono text-[10px] font-bold uppercase tracking-wider whitespace-nowrap shrink-0">
-              DỄ LỘ
+              Mô phỏng
             </span>
           </div>
 
@@ -172,7 +172,7 @@ export const DiscreetLabelSliderCard: React.FC<
               <span>TEM DAILY WELLNESS</span>
             </span>
             <span className="px-2 py-0.5 rounded bg-[#0F5C56] text-[#FFD166] font-mono text-[10px] font-bold uppercase tracking-wider whitespace-nowrap shrink-0">
-              KÍN 100%
+              Mô phỏng
             </span>
           </div>
 
@@ -180,7 +180,7 @@ export const DiscreetLabelSliderCard: React.FC<
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-[#0F5C56] shrink-0 mt-[2px]" />
               <span className="font-sans text-[12px] md:text-[12.5px] font-medium leading-snug text-[#141413]">
-                Chỉ in <strong className="font-bold font-mono">#{displayCode}</strong> —{' '}
+                Mã đơn <strong className="font-bold font-mono">#{displayCode}</strong> —{' '}
                 <strong className="font-bold">0 tên shop, 0 tên thật, 0 SĐT</strong>
               </span>
             </li>
@@ -216,7 +216,7 @@ export const DiscreetLabelSliderCard: React.FC<
           min={0}
           max={100}
           value={pct}
-          aria-label="Kéo thanh trượt so sánh tem sàn TMĐT và tem ẩn danh Daily Wellness"
+          aria-label="So sánh hai mẫu tem mô phỏng"
           onChange={(e) => applyProgress(Number(e.target.value) / 100)}
           onPointerDown={(e) => e.stopPropagation()}
           className="absolute inset-0 z-20 w-full h-full opacity-0 cursor-grab active:cursor-grabbing"

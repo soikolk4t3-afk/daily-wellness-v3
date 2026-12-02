@@ -671,7 +671,7 @@ export default function App() {
     setVaultPin(DEFAULT_VAULT_PIN);
     setScreen('guest-home');
     setWipeConfirmation(
-      'Đã xóa sạch dấu vết phiên: túi hàng, ghi chú, tủ nhận & PIN két đã về mặc định.'
+      'Đã xóa túi, đơn và ghi chú. Tủ nhận và PIN đã về mặc định.'
     );
     if (wipeToastTimerRef.current !== null) {
       window.clearTimeout(wipeToastTimerRef.current);

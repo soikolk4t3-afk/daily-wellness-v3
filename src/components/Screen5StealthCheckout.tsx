@@ -245,8 +245,8 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
 
   const step2CtaLabel =
     deliveryMethod === 'locker'
-      ? 'Xác nhận & Lấy mã OTP'
-      : 'Xác nhận đặt đơn kín';
+      ? 'Tạo đơn mẫu & lấy OTP'
+      : 'Tạo đơn mẫu';
 
   const renderPrimaryActionButton = (isMobileFooter = false) => {
     if (checkoutStep === 1) {
@@ -616,7 +616,7 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                       {selectedLocker && (
                         <div className="pt-2 border-t border-dashed border-[#141413]/20 flex items-center justify-between gap-2 font-mono text-[10.5px] font-bold">
                           <span className="text-[#0F5C56]">
-                            Còn ngăn trống 24/7 ({selectedLocker.availableSlots} ô)
+                            {selectedLocker.availableSlots} ô trống · Mô phỏng
                           </span>
                           <span className="text-[#141413]/65">
                             {selectedLocker.lockerCode}
@@ -629,7 +629,7 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                     <div className="rounded-lg bg-[#95D5B2]/45 border-[2px] border-[#141413] px-3 py-1.5 flex items-center gap-2 text-[#141413]">
                       <Lock className="w-3.5 h-3.5 text-[#0F5C56] shrink-0" />
                       <p className="font-mono text-[10.5px] md:text-[11px] font-bold leading-tight">
-                        Mở tủ bằng mã OTP ẩn danh · Không cần gặp shipper
+                        Chọn tủ để xem nơi nhận trên đơn mẫu. Tủ đã chọn lưu trong tab này. Bản thử không gửi yêu cầu đến tủ.
                       </p>
                     </div>
                   </div>
@@ -639,6 +639,9 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                     aria-label="Thông tin giao thả 30 phút"
                     className="rounded-xl bg-white border-[2.5px] border-[#141413] shadow-[4px_4px_0_#141413] p-3 md:p-4 space-y-2.5 min-w-0"
                   >
+                    <p className="text-[12px] font-medium leading-snug">
+                      Điểm thả và biệt danh được lưu trong tab để hiện trên đơn mẫu. Bên giao nhận không nhận thông tin này.
+                    </p>
                     <div className="space-y-1.5">
                       <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#141413]/70">
                         Chọn nhanh quận (Không cần chia sẻ GPS)
@@ -697,7 +700,7 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                           htmlFor="courier-nickname-input"
                           className="block font-mono text-[10.5px] font-bold text-[#141413]"
                         >
-                          Biệt danh nhận
+                          Biệt danh (tùy chọn)
                         </label>
                         <input
                           id="courier-nickname-input"
@@ -723,10 +726,10 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                   </section>
                 )}
 
-                {/* Khối Cam kết đóng gói gọn nhẹ: Tem hộp 0 danh tính + nút Xem thử hộp */}
+                {/* Khối Cam kết đóng gói gọn nhẹ: Tem trên hộp · Mô phỏng + nút Xem thử hộp */}
                 <section
                   data-tutorial-target="label-compare-slider"
-                  aria-label="Cam kết đóng gói Tem hộp 0 danh tính"
+                  aria-label="Mẫu tem trên hộp"
                   className="rounded-xl bg-white border-[2.5px] border-[#141413] shadow-[3px_3px_0_#141413] px-3 py-2.5 flex items-center justify-between gap-2.5 min-w-0"
                 >
                   <div className="flex items-center gap-2.5 min-w-0 flex-1">
@@ -735,10 +738,10 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                     </span>
                     <div className="min-w-0 flex-1">
                       <p className="font-display text-[13px] md:text-[14px] font-extrabold text-[#141413] leading-tight">
-                        Tem hộp 0 danh tính
+                        Tem trên hộp · Mô phỏng
                       </p>
                       <p className="text-[11px] md:text-[12px] font-medium text-[#141413]/75 leading-snug mt-0.5">
-                        Hộp trơn · 0 tên shop &amp; tên món
+                        Xem mã đơn trên mẫu tem Daily Wellness.
                       </p>
                     </div>
                   </div>
@@ -753,7 +756,7 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                     className="min-h-[38px] px-3 rounded-xl bg-[#FDF6E9] hover:bg-[#FFD166] border-[2px] border-[#141413] shadow-[2px_2px_0_#141413] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none font-mono text-[11px] font-extrabold text-[#141413] inline-flex items-center gap-1 shrink-0 whitespace-nowrap cursor-pointer transition-colors"
                   >
                     <Eye className="w-3.5 h-3.5" />
-                    <span>Xem thử hộp</span>
+                    <span>Xem thử tem</span>
                   </button>
                 </section>
               </>
@@ -789,7 +792,7 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                 {/* BƯỚC 2: Chọn phương thức thanh toán (MoMo / ZaloPay / VietQR) */}
                 <section aria-label="Chọn phương thức thanh toán" className="space-y-2.5 min-w-0">
                   <h1 className="font-display text-[15.5px] md:text-[17px] font-extrabold text-[#141413]">
-                    Chọn ví thanh toán ẩn danh
+                    Chọn cách thanh toán · Mô phỏng
                   </h1>
 
                   <div
@@ -856,11 +859,7 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                             <p className="mt-2 pt-2 border-t border-dashed border-[#141413]/25 font-sans text-[11.5px] md:text-[12px] font-semibold text-[#0F5C56] leading-snug flex items-start gap-1.5">
                               <ShieldCheck className="w-3.5 h-3.5 shrink-0 mt-0.5" />
                               <span>
-                                Nội dung chuyển khoản chỉ hiện mã đơn{' '}
-                                <strong className="font-mono text-[#141413]">
-                                  {previewOrderCode}
-                                </strong>
-                                , không lưu tên sản phẩm trên sao kê ví/ngân hàng.
+                                Lựa chọn này được lưu trên đơn mẫu. Bản thử không kết nối ví hay ngân hàng và không trừ tiền.
                               </span>
                             </p>
                           )}
@@ -993,7 +992,7 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
                       </p>
                     </div>
                     <span className="px-2 py-1 rounded-lg bg-[#95D5B2] border-[1.5px] border-[#141413] font-mono text-[10px] font-extrabold text-[#141413] shrink-0 whitespace-nowrap">
-                      Còn {loc.availableSlots} ô
+                      {loc.availableSlots} ô trống · Mô phỏng
                     </span>
                   </button>
                 );
@@ -1010,7 +1009,7 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
           className="absolute inset-0 z-40 bg-[#141413]/70 p-3 md:p-6 flex items-end sm:items-center justify-center animate-spring-pop"
           role="dialog"
           aria-modal="true"
-          aria-label="Xem thử hộp và đối chiếu tem bọc kín"
+          aria-label="Xem thử tem"
         >
           <div
             onClick={(e) => e.stopPropagation()}
@@ -1020,13 +1019,13 @@ export const Screen5StealthCheckout: React.FC<Screen5StealthCheckoutProps> = ({
               <div className="flex items-center gap-2">
                 <Package className="w-4 h-4 text-[#141413]" />
                 <p className="font-display text-[15px] font-extrabold text-[#141413]">
-                  Xem thử hộp &amp; Tem 0 danh tính
+                  Xem thử tem · Mô phỏng
                 </p>
               </div>
               <button
                 type="button"
                 onClick={() => setShowLabelModal(false)}
-                aria-label="Đóng xem thử hộp"
+                aria-label="Đóng xem thử tem"
                 className="w-8 h-8 rounded-lg bg-white border-[2px] border-[#141413] flex items-center justify-center cursor-pointer"
               >
                 <X className="w-4 h-4 stroke-[2.5]" />

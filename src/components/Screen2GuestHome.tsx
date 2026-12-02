@@ -90,7 +90,7 @@ export const Screen2GuestHome: React.FC<Screen2GuestHomeProps> = ({
   );
 
   const tickerText =
-    'XUẤT KHO NHÀ THUỐC TP.HCM • TỦ TỰ ĐỘNG 24/7 • GIAO THẢ KHÔNG GỌI ĐIỆN • ';
+    'THỬ CHỌN MÓN • XEM TỦ MẪU • THỬ GIAO TẠI ĐIỂM HẸN • ';
 
   return (
     <div className="flex-1 flex flex-col min-h-0 min-w-0 bg-[#FDF6E9]">
@@ -291,8 +291,8 @@ export const Screen2GuestHome: React.FC<Screen2GuestHomeProps> = ({
           }
         >
           {cartCount > 0
-            ? 'TÚI TẠM TRONG PHIÊN • ĐÓNG GÓI HỘP NÂU TRƠN 2 LỚP'
-            : '100% TRÊN PHIÊN • TỰ ĐỘNG XÓA KHI ĐÓNG TAB'}
+            ? 'TÚI VÀ ĐƠN MẪU LƯU TRONG PHIÊN TRÌNH DUYỆT'
+            : 'TÚI HÀNG VẪN CÒN KHI TẢI LẠI TRANG'}
         </p>
 
         {(cartCount > 0 || orderCount > 0) && (

@@ -296,10 +296,10 @@ export const Screen3FitQuiz: React.FC<Screen3FitQuizProps> = ({
             <div className="rounded-2xl bg-[#FFD166] border-[2.5px] border-[#141413] shadow-[4px_4px_0_#141413] p-3.5 md:p-5 flex items-center justify-between gap-2">
               <div className="min-w-0">
                 <p className="font-mono text-[10px] font-bold uppercase text-[#0F5C56]">
-                  Lọc tức thì trên máy • 0 gửi dữ liệu
+                  Các mẫu có sẵn được lọc theo lựa chọn của bạn.
                 </p>
                 <h2 className="font-display text-[18px] md:text-[20px] font-extrabold text-[#141413] leading-tight">
-                  Top {results.length} gợi ý phù hợp nhất cho bạn
+                  {results.length} gợi ý từ quiz
                 </h2>
               </div>
               <button

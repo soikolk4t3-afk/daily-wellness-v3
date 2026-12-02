@@ -41,7 +41,7 @@ const FAQ_ITEMS: FaqItem[] = [
     id: 'thickness-diff',
     question: '0.01mm, 0.03mm, 0.04mm khác nhau thế nào?',
     answer:
-      'Đều đạt chuẩn kiểm định điện tử Bộ Y tế. 0.01mm–0.02mm (Polyurethane) mỏng và truyền nhiệt nhanh nhất; 0.03mm–0.04mm là cao su siêu mỏng cân bằng giữa cảm giác thật và giá tiết kiệm.',
+      '0.01mm–0.02mm (Polyurethane) mỏng và truyền nhiệt nhanh nhất; 0.03mm–0.04mm là cao su siêu mỏng cân bằng giữa cảm giác thật và giá tiết kiệm.',
   },
   {
     id: 'latex-allergy',
@@ -50,10 +50,22 @@ const FAQ_ITEMS: FaqItem[] = [
       'Bạn nên chọn chất liệu Polyurethane 100% không chứa Latex như Sagami Original 0.01 hoặc Sagami Original 0.02 Large — không mùi cao su, không gây ngứa rát và cực kỳ lành tính.',
   },
   {
-    id: 'privacy-proof',
-    question: 'Đặt hàng có lưu lịch sử hay lộ tên trên đơn/sao kê không?',
+    id: 'quiz-data',
+    question: 'Quiz dùng câu trả lời của tôi thế nào?',
     answer:
-      'Hoàn toàn không. App không cần đăng nhập và không lưu dữ liệu ra máy chủ. Tem bưu kiện chỉ ghi "Sản phẩm chăm sóc", còn sao kê Momo/ZaloPay/VietQR chỉ hiện "HCMC DAILY WELLNESS".',
+      'Quiz lọc các mẫu có sẵn trên thiết bị theo lựa chọn của bạn. Tải lại trang sẽ đặt lại câu trả lời và kết quả.',
+  },
+  {
+    id: 'network',
+    question: 'Khi nào trang kết nối với Google?',
+    answer:
+      'Trang tải phông chữ từ Google Fonts. Nếu bạn mở chỉ đường, Google Maps nhận tọa độ của tủ mẫu. Quiz không gửi câu trả lời đến các dịch vụ này.',
+  },
+  {
+    id: 'privacy-proof',
+    question: 'Ai có thể xem thông tin đơn mẫu?',
+    answer:
+      'Người dùng cùng tab có thể xem lại túi, nơi nhận, ví đã chọn và đơn mẫu sau khi tải lại. Bản thử không gửi đơn cho nhà thuốc, bên giao nhận hay bên thanh toán. Chọn “Xem thử tem” trong túi để xem mã đơn trên tem mẫu.',
   },
 ];
 
@@ -103,7 +115,7 @@ export const SizeGuideFaqModal: React.FC<SizeGuideFaqModalProps> = ({
             </div>
             <div className="min-w-0">
               <p className="font-mono text-[9.5px] font-bold uppercase text-[#141413]/75">
-                TRA CỨU OFFLINE • 0 GỬI DỮ LIỆU
+                CẨM NANG BẢN THỬ
               </p>
               <h2 className="font-display text-[15px] font-extrabold text-[#141413] leading-tight">
                 Tình huống &amp; Đo Size chuẩn
@@ -165,7 +177,7 @@ export const SizeGuideFaqModal: React.FC<SizeGuideFaqModalProps> = ({
           {activeTab === 'situations' ? (
             <>
               <p className="font-mono text-[10.5px] font-bold text-[#0F5C56]">
-                Tra cứu nhanh theo tình huống thực tế (dựa trên thông số y tế):
+                Chọn tình huống để xem gợi ý từ các mẫu có sẵn.
               </p>
 
               {SITUATION_GUIDES.map((sit) => {
@@ -333,7 +345,7 @@ export const SizeGuideFaqModal: React.FC<SizeGuideFaqModalProps> = ({
         <div className="shrink-0 px-3.5 py-2.5 bg-white border-t-2 border-[#141413] flex items-center justify-between gap-2">
           <div className="flex items-center gap-1.5 font-mono text-[10px] font-bold text-[#0F5C56]">
             <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
-            <span>0 gửi dữ liệu cá nhân</span>
+            <span>Tra cứu trên thiết bị</span>
           </div>
 
           <div className="flex items-center gap-2 shrink-0">

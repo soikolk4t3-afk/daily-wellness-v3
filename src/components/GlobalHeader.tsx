@@ -42,7 +42,7 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
             Daily Wellness
           </p>
           <p className="hidden md:block font-mono text-[10px] font-bold text-[#0F5C56] tracking-wide mt-0.5 whitespace-nowrap">
-            100% ẨN DANH • KHÔNG LƯU VẾT
+            BẢN THỬ NGHIỆM
           </p>
         </div>
       </div>
@@ -107,12 +107,12 @@ export const GlobalHeader: React.FC<GlobalHeaderProps> = ({
         <button
           type="button"
           onClick={onWipeSession}
-          aria-label="Xóa dấu vết phiên"
-          title="Xóa sạch toàn bộ dữ liệu phiên (túi, ghi chú, tủ & PIN két)"
+          aria-label="Đặt lại phiên"
+          title="Xóa túi, đơn và ghi chú, đặt lại tủ nhận và PIN"
           className="min-w-[30px] min-h-[32px] sm:min-w-[34px] sm:min-h-[34px] md:min-w-[40px] md:min-h-[40px] lg:px-2.5 rounded-xl border-[2px] md:border-[2.5px] border-[#141413] bg-white hover:bg-[#F26B50]/25 shadow-[2px_2px_0_#141413] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none text-[#141413] font-mono text-[11px] font-bold flex items-center justify-center gap-1.5 transition-all cursor-pointer shrink-0"
         >
           <Trash2 className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#F26B50] stroke-[2.4] shrink-0" aria-hidden="true" />
-          <span className="hidden lg:inline whitespace-nowrap">Xóa dấu vết phiên</span>
+          <span className="hidden lg:inline whitespace-nowrap">Đặt lại phiên</span>
         </button>
 
         <div

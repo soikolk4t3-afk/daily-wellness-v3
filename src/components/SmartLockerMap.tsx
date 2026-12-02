@@ -347,7 +347,7 @@ export const SmartLockerMap: React.FC<SmartLockerMapProps> = ({
                 </div>
 
                 <span className="px-1.5 py-0.5 rounded-md bg-[#FDF6E9] border border-[#141413] font-mono text-[9.5px] font-bold text-[#0F5C56] shrink-0 whitespace-nowrap">
-                  Còn {loc.availableSlots} ô
+                  {loc.availableSlots} ô trống · Mô phỏng
                 </span>
               </button>
             );
@@ -480,7 +480,7 @@ export const SmartLockerLocationCard: React.FC<SmartLockerLocationCardProps> = (
           className="w-full min-h-[40px] px-3 rounded-xl bg-[#FFD166] hover:bg-[#95D5B2] border-[2px] border-[#141413] shadow-[3px_3px_0_#141413] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none font-mono text-[11.5px] font-bold text-[#141413] flex items-center justify-center gap-1.5 transition-all"
         >
           <Navigation className="w-3.5 h-3.5 stroke-[2.4]" />
-          <span>Chỉ đường tới tủ</span>
+          <span>Mở vị trí tủ trên Google Maps</span>
           <ExternalLink className="w-3.5 h-3.5 stroke-[2.4]" />
         </a>
       </div>

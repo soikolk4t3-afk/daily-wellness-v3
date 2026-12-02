@@ -35,7 +35,7 @@ export const MaskedCourierTutorialOverlay: React.FC<
                 SO SÁNH TEM VẬN CHUYỂN
               </p>
               <h2 className="font-display text-[14.5px] font-extrabold text-[#141413] leading-snug mt-0.5 break-words">
-                Khác gì so với đặt trên Shopee/Lazada?
+                Hai mẫu tem hiển thị gì?
               </h2>
             </div>
           </div>
@@ -64,12 +64,10 @@ export const MaskedCourierTutorialOverlay: React.FC<
                 1
               </span>
               <p className="font-sans text-[13px] font-medium text-[#141413] leading-relaxed">
-                <strong className="font-bold">Không tên thật &amp; SĐT:</strong>{' '}
-                Tem chỉ in mã đơn{' '}
+                Mẫu tem Daily Wellness hiển thị mã đơn{' '}
                 <span className="font-mono text-[11px] font-bold uppercase tracking-wider">
                   #{displayCode}
-                </span>{' '}
-                và biệt danh nhận hàng.
+                </span>.
               </p>
             </div>
             <div className="flex items-start gap-2.5">
@@ -77,8 +75,7 @@ export const MaskedCourierTutorialOverlay: React.FC<
                 2
               </span>
               <p className="font-sans text-[13px] font-medium text-[#141413] leading-relaxed flex-1">
-                <strong className="font-bold">Không gọi điện làm phiền:</strong>{' '}
-                Tài xế thả đúng điểm hẹn, chụp ảnh xác nhận qua app và rời đi.
+                Điểm thả và biệt danh nằm trong đơn mẫu của phiên này.
               </p>
             </div>
             <div className="flex items-start gap-2.5">
@@ -86,8 +83,7 @@ export const MaskedCourierTutorialOverlay: React.FC<
                 3
               </span>
               <p className="font-sans text-[13px] font-medium text-[#141413] leading-relaxed">
-                <strong className="font-bold">Hộp nâu trơn 2 lớp:</strong>{' '}
-                Xuất kho trực tiếp từ nhà thuốc gần bạn trong 30 phút, không logo.
+                Bản thử không chuyển đơn cho nhà thuốc hay bên giao nhận.
               </p>
             </div>
           </section>

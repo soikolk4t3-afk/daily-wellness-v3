@@ -51,7 +51,7 @@ export const OrderListOverlay: React.FC<OrderListOverlayProps> = ({
                 Đơn của bạn ({orders.length})
               </h2>
               <p className="font-mono text-[10px] font-bold text-[#141413]/75 mt-0.5">
-                Chỉ giữ tạm trong phiên • Không lưu máy
+                Đơn mẫu lưu trong phiên trình duyệt
               </p>
             </div>
           </div>
@@ -78,7 +78,7 @@ export const OrderListOverlay: React.FC<OrderListOverlayProps> = ({
                 Chưa có đơn hàng nào
               </p>
               <p className="text-[12px] font-medium text-[#141413]/75 leading-snug">
-                Sau khi đặt hàng ẩn danh, mã OTP và tủ nhận hàng sẽ nằm ở đây để bạn mở xem lại bất cứ lúc nào.
+                Khi bạn tạo đơn mẫu, thông tin nhận hàng sẽ hiện ở đây trong phiên này.
               </p>
             </div>
           ) : (
@@ -184,7 +184,7 @@ export const OrderListOverlay: React.FC<OrderListOverlayProps> = ({
               className="w-full min-h-[42px] px-3.5 rounded-xl bg-white hover:bg-[#F26B50]/20 border-[2px] border-[#141413] font-display text-[12.5px] font-bold text-[#141413] flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
             >
               <Trash2 className="w-4 h-4 text-[#F26B50] shrink-0" />
-              <span>Xóa sạch toàn bộ dữ liệu</span>
+              <span>Đặt lại phiên</span>
             </button>
           ) : (
             <div className="grid grid-cols-2 gap-2">

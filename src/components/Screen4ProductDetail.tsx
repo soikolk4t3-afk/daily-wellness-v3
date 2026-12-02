@@ -99,7 +99,7 @@ export const Screen4ProductDetail: React.FC<Screen4ProductDetailProps> = ({
           <span>Quay lại</span>
         </button>
         <span className="px-2.5 py-0.5 rounded-full bg-[#95D5B2] border-[1.5px] border-[#141413] font-mono text-[10px] font-bold text-[#141413]">
-          {product.mohLicenseNo} · Chuẩn Bộ Y tế
+          Mã công bố mẫu · {product.mohLicenseNo}
         </span>
       </div>
 
@@ -227,7 +227,7 @@ export const Screen4ProductDetail: React.FC<Screen4ProductDetailProps> = ({
               <span className="flex items-center gap-2 min-w-0">
                 <ScanBarcode className="w-4 h-4 text-[#141413] shrink-0" />
                 <span className="font-mono text-[11px] md:text-[11.5px] font-bold text-[#141413] leading-tight text-left break-words">
-                  Xác thực nguồn gốc • Lô {product.batchNo}
+                  Lô {product.batchNo} · Mô phỏng
                 </span>
               </span>
               <span className="px-2.5 py-1 rounded-lg bg-[#141413] text-[#FFD166] font-mono text-[10.5px] font-bold shrink-0 whitespace-nowrap">
@@ -244,12 +244,12 @@ export const Screen4ProductDetail: React.FC<Screen4ProductDetailProps> = ({
 
               return (
                 <section
-                  aria-label="Đánh giá ẩn danh"
+                  aria-label="Đánh giá sản phẩm"
                   className="space-y-2 pb-1"
                 >
                   <div className="flex items-center justify-between gap-2 px-0.5">
                     <p className="font-mono text-[10px] md:text-[11px] font-bold uppercase tracking-wider text-[#141413]/70">
-                      ĐÁNH GIÁ ẨN DANH ({displayReviews.length})
+                      ĐÁNH GIÁ MẪU VÀ TRONG PHIÊN ({displayReviews.length})
                     </p>
                     <span className="inline-flex items-center gap-1 font-mono text-[10.5px] font-bold text-[#141413] bg-[#FFD166] px-2 py-0.5 rounded-md border border-[#141413]">
                       <Star className="w-3 h-3 fill-[#141413]" />
@@ -370,7 +370,7 @@ export const Screen4ProductDetail: React.FC<Screen4ProductDetailProps> = ({
             <div className="pt-2 border-t border-dashed border-[#141413]/25 space-y-1.5 text-[11.5px] font-medium text-[#141413]/80">
               <div className="flex items-center gap-1.5">
                 <Check className="w-3.5 h-3.5 text-[#0F5C56] stroke-[2.8] shrink-0" />
-                <span>Hộp carton nâu trơn 2 lớp, không logo</span>
+                <span>Xem trước mẫu tem trong túi hàng</span>
               </div>
               <div className="flex items-center gap-1.5">
                 <Check className="w-3.5 h-3.5 text-[#0F5C56] stroke-[2.8] shrink-0" />
@@ -378,7 +378,7 @@ export const Screen4ProductDetail: React.FC<Screen4ProductDetailProps> = ({
               </div>
               <div className="flex items-center gap-1.5">
                 <Check className="w-3.5 h-3.5 text-[#0F5C56] stroke-[2.8] shrink-0" />
-                <span>Sao kê ví chỉ hiện HCMC DAILY WELLNESS</span>
+                <span>Thanh toán mô phỏng, không trừ tiền</span>
               </div>
             </div>
           </aside>
@@ -437,7 +437,7 @@ export const Screen4ProductDetail: React.FC<Screen4ProductDetailProps> = ({
           className="absolute inset-0 z-40 bg-[#141413]/70 p-4 flex items-center justify-center animate-spring-pop"
           role="dialog"
           aria-modal="true"
-          aria-label="Xác thực mã lô sản phẩm"
+          aria-label="Kết quả kiểm tra mẫu"
         >
           <div
             onClick={(e) => e.stopPropagation()}
@@ -448,7 +448,7 @@ export const Screen4ProductDetail: React.FC<Screen4ProductDetailProps> = ({
                 <PharmacySealSvg className="w-7 h-7 shrink-0" />
                 <div>
                   <p className="font-mono text-[10px] font-bold text-[#0F5C56]">
-                    ĐÃ XÁC THỰC CHÍNH HÃNG
+                    Kết quả kiểm tra mẫu · Mô phỏng
                   </p>
                   <p className="font-display text-[14px] font-extrabold text-[#141413]">
                     Mã lô {product.batchNo}
@@ -496,7 +496,7 @@ export const Screen4ProductDetail: React.FC<Screen4ProductDetailProps> = ({
 
               <div className="flex items-center gap-1.5 font-mono text-[11px] font-bold text-[#0F5C56]">
                 <ShieldCheck className="w-4 h-4 shrink-0" />
-                <span>Xuất trực tiếp từ {product.pharmacyPartner}</span>
+                <span>Nhà thuốc trong dữ liệu mẫu · {product.pharmacyPartner}</span>
               </div>
             </div>
           </div>

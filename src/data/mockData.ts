@@ -121,7 +121,7 @@ export const PRODUCTS: Product[] = [
         district: 'Bình Thạnh',
         rating: 5,
         comment:
-          'Sao kê ví chỉ hiện HCMC DAILY WELLNESS. Giao tới nơi nguyên tem nhập khẩu.',
+          'Mình xem được mã đơn trên tem mẫu.',
         verifiedDate: '6 ngày trước',
       },
     ],
@@ -1092,7 +1092,7 @@ export function getQuizStepConfig(
     return {
       id: 'goal',
       question: 'Mục tiêu chính hôm nay của bạn?',
-      helper: 'Chọn nhanh 1 nhánh — gợi ý lọc 100% trên thiết bị, không lưu lịch sử.',
+      helper: 'Quiz lọc các mẫu có sẵn trên thiết bị theo lựa chọn của bạn. Tải lại trang sẽ đặt lại quiz.',
       options: QUIZ_GOAL_OPTIONS,
     };
   }
@@ -1102,7 +1102,7 @@ export function getQuizStepConfig(
   return {
     id: 'budget',
     question: 'Mức ngân sách dự kiến?',
-    helper: 'Xuất kho trực tiếp từ nhà thuốc TP.HCM & đóng hộp nâu trơn kín đáo.',
+    helper: 'Chọn khoảng giá bạn muốn tham khảo.',
     options: QUIZ_BUDGET_OPTIONS,
   };
 }
